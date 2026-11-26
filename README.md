@@ -1,2 +1,2 @@
 ![External Banner](https://files.catbox.moe/ggemf2.png)
-im so fucking sorry ill finish this later
+<p align="center"> ill finish this later im gay </p>
