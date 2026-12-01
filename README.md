@@ -3,8 +3,9 @@
 
 
 
-astar <img src="https://img.shields.io/badge/or skyler-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a><br>
- 𝟘𝟙  /  𝟘𝟠  /  𝟚𝟞 　![](https://komarev.com/ghpvc/?username=LlNLlE&style=flat&color=8f92c7&base=1837&label=lin+lie's+gf) <br>
+ᩰ ݄̮݁ᩚ𓏺◟ ͜ **15** 𓈒 ⑅ ◟ **𝓪**star <img src="https://img.shields.io/badge/or skyler-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a><br> 
+ 𝟘𝟙  **/**  𝟘𝟠  **/**  𝟚𝟞 　![](https://komarev.com/ghpvc/?username=LlNLlE&style=flat&color=8f92c7&base=1837&label=lin+lie's+gf) <br>
+ꨄ **noah**, dia, alex ᧆꩰ torch irl.
   <table>
     <tr>      
       <td>
